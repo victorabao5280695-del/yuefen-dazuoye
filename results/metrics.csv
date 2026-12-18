@@ -1,0 +1,123 @@
+source,scope,seed,ablated,dim,adjacent_edges,rho_nearness,corr_intact,corr_largest_dim,context_words
+wiki-shard,seasonal,fixed,0,8,8,0.8162942961685713,1.0,0.9240327987036905,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-shard,seasonal,fixed,0,16,10,0.775078875885165,1.0,0.9987364307217963,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-shard,seasonal,fixed,0,22,10,0.7745700435359872,0.9999999999999999,0.9999999999999999,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-shard,seasonal,fixed,1,8,5,0.6822169721602068,0.9286239002645471,0.9449460158455106,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-shard,seasonal,fixed,1,16,9,0.738570154831654,0.9409033555810588,0.9988600377524383,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-shard,seasonal,fixed,1,22,9,0.7458210158074385,0.94445484396576,1.0,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-shard,random-number,42,0,8,12,0.7605771539335962,0.9999999999999999,0.9795043381271051,two seven one ten five six eleven seventeen four twelve
+wiki-shard,random-number,42,0,16,12,0.7827113611228329,1.0,0.9990856342068287,two seven one ten five six eleven seventeen four twelve
+wiki-shard,random-number,42,0,22,12,0.7917431353207397,1.0,1.0,two seven one ten five six eleven seventeen four twelve
+wiki-shard,random-number,42,1,8,2,0.019717253530641816,0.23539705923960438,0.969457339995514,two seven one ten five six eleven seventeen four twelve
+wiki-shard,random-number,42,1,16,2,-0.03409176739491617,0.2691928230590572,0.9994441414111275,two seven one ten five six eleven seventeen four twelve
+wiki-shard,random-number,42,1,22,2,-0.024551160847831422,0.2728179500436463,1.0,two seven one ten five six eleven seventeen four twelve
+wiki-shard,random-number,43,0,8,12,0.7965770426379294,1.0,0.9786697848699921,five fifteen one seven six eight thirteen four ten seventeen
+wiki-shard,random-number,43,0,16,12,0.7946689213285124,1.0,0.9988383925800736,five fifteen one seven six eight thirteen four ten seventeen
+wiki-shard,random-number,43,0,22,12,0.7946689213285124,0.9999999999999999,0.9999999999999999,five fifteen one seven six eight thirteen four ten seventeen
+wiki-shard,random-number,43,1,8,3,-0.09375236033601947,0.168130435367476,0.9678884233098175,five fifteen one seven six eight thirteen four ten seventeen
+wiki-shard,random-number,43,1,16,3,-0.10761804185111597,0.20468448723757346,0.9987918297588785,five fifteen one seven six eight thirteen four ten seventeen
+wiki-shard,random-number,43,1,22,3,-0.11143428446994988,0.1894804627586878,1.0,five fifteen one seven six eight thirteen four ten seventeen
+wiki-shard,random-number,44,0,8,12,0.801410949955119,1.0,0.9669732058990063,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-shard,random-number,44,0,16,12,0.7271214269751524,1.0,0.9961711335419698,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-shard,random-number,44,0,22,12,0.7520542120848672,1.0,1.0,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-shard,random-number,44,1,8,3,0.1412009768968543,0.4294081635136151,0.9040781376175594,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-shard,random-number,44,1,16,3,0.07950505455903958,0.42755682077902235,0.9991148206485654,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-shard,random-number,44,1,22,3,0.07467114724184998,0.4169422923699521,1.0,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+synthetic-seasonal,vocab,42,0,16,12,0.9845905956591462,1.0,0.9944287948187043,
+synthetic-seasonal,vocab,42,0,32,12,0.9830640986116127,0.9999999999999999,0.9951478341697165,
+synthetic-seasonal,vocab,42,0,64,12,0.9778485670325395,1.0,1.0,
+synthetic-seasonal,vocab,42,1,16,12,0.980392728778429,0.9961722173834886,0.9934309832494453,
+synthetic-seasonal,vocab,42,1,32,12,0.9787390236436009,0.9959732210112744,0.9945167309706446,
+synthetic-seasonal,vocab,42,1,64,12,0.9709793303186385,0.9968340737710263,1.0,
+synthetic-independent,vocab,42,0,16,12,0.9845905956591462,0.9999999999999999,0.9951408809055585,
+synthetic-independent,vocab,42,0,32,12,0.9845905956591462,1.0,0.9957105195468561,
+synthetic-independent,vocab,42,0,64,12,0.9795022721673676,1.0,1.0,
+synthetic-independent,vocab,42,1,16,0,-0.1522680804914726,-0.15955970992717428,0.5095470591667781,
+synthetic-independent,vocab,42,1,32,0,-0.1789817788233099,-0.1687572038625408,0.5560998503372956,
+synthetic-independent,vocab,42,1,64,3,-0.07861459794797833,-0.04171901486670277,0.9999999999999999,
+synthetic-seasonal,vocab,43,0,16,12,0.9845905956591462,1.0,0.9954559104073228,
+synthetic-seasonal,vocab,43,0,32,12,0.9845905956591462,1.0,0.9954175236759357,
+synthetic-seasonal,vocab,43,0,64,12,0.9793750640800732,0.9999999999999999,0.9999999999999999,
+synthetic-seasonal,vocab,43,1,16,12,0.9756860295485338,0.9947042845175396,0.9914235625454012,
+synthetic-seasonal,vocab,43,1,32,12,0.9842089713972627,0.9980155179642008,0.9964914861824925,
+synthetic-seasonal,vocab,43,1,64,12,0.9764492780723005,0.9971956113480277,0.9999999999999998,
+synthetic-independent,vocab,43,0,16,12,0.9845905956591462,1.0,0.9963032052082327,
+synthetic-independent,vocab,43,0,32,12,0.9840817633099683,1.0,0.9964479465918158,
+synthetic-independent,vocab,43,0,64,12,0.9786118155563063,1.0,1.0,
+synthetic-independent,vocab,43,1,16,3,0.03981613132316702,0.1138378989095555,0.18731346458613143,
+synthetic-independent,vocab,43,1,32,0,-0.03943450706128363,0.025427419876389443,0.3934650059909218,
+synthetic-independent,vocab,43,1,64,3,0.06576658113123754,0.10145698556177843,1.0,
+synthetic-seasonal,vocab,44,0,16,12,0.9845905956591462,1.0,0.9943072927492609,
+synthetic-seasonal,vocab,44,0,32,12,0.9828096824370236,1.0,0.9952332351585315,
+synthetic-seasonal,vocab,44,0,64,12,0.9750499891120614,1.0,1.0,
+synthetic-seasonal,vocab,44,1,16,12,0.9778485670325395,0.9953984281179035,0.9859041851405769,
+synthetic-seasonal,vocab,44,1,32,12,0.9732690758899389,0.9935376222968108,0.9905386077822463,
+synthetic-seasonal,vocab,44,1,64,12,0.9705977060567552,0.995931778876455,0.9999999999999998,
+synthetic-independent,vocab,44,0,16,12,0.983700139048085,1.0,0.9941491915427857,
+synthetic-independent,vocab,44,0,32,12,0.9828096824370236,1.0,0.995384197588429,
+synthetic-independent,vocab,44,0,64,12,0.9753044052866503,1.0,1.0,
+synthetic-independent,vocab,44,1,16,0,-0.09311631989954716,-0.016097074933960044,0.35648359664069024,
+synthetic-independent,vocab,44,1,32,1,-0.03231085417279369,-0.006269083321022493,0.5413461755049956,
+synthetic-independent,vocab,44,1,64,2,0.041978668807172895,0.17799265898890634,0.9999999999999999,
+wiki,vocab,fixed,0,64,8,0.33595655854467765,0.9999999999999999,0.7179327326732676,
+wiki,vocab,fixed,0,128,5,0.3619070083527482,1.0,0.8788346595953465,
+wiki,vocab,fixed,0,256,6,0.47219642003704787,1.0,1.0,
+wiki,vocab,fixed,1,64,8,0.3236173740771147,0.9978394484412857,0.702127619912776,
+wiki,vocab,fixed,1,128,4,0.3171297616250971,0.9987295993363249,0.873737370795942,
+wiki,vocab,fixed,1,256,3,0.4566770333871234,0.9989262437224308,0.9999999999999999,
+wiki,seasonal,fixed,0,8,3,0.47486778987023165,0.9999999999999998,0.9086553205652025,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki,seasonal,fixed,0,16,4,0.5704010634283736,0.9999999999999999,0.9916319259941274,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki,seasonal,fixed,0,22,4,0.5702738553410791,1.0,1.0,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki,seasonal,fixed,1,8,3,0.3737373604711332,0.9295035660212908,0.9257742722211738,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki,seasonal,fixed,1,16,3,0.4210587689446736,0.946980955887067,0.9973253795942665,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki,seasonal,fixed,1,22,3,0.42016831233361246,0.9528586468565685,1.0,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki,random-number,42,0,8,5,0.7365348254349426,0.9999999999999998,0.9495505709649517,two seven one ten five six eleven seventeen four twelve
+wiki,random-number,42,0,16,6,0.6918847867945861,1.0,0.9964183568327456,two seven one ten five six eleven seventeen four twelve
+wiki,random-number,42,0,22,6,0.6996444801195484,1.0,1.0,two seven one ten five six eleven seventeen four twelve
+wiki,random-number,42,1,8,3,0.13127874608788614,0.5763449961356337,0.9400913931255434,two seven one ten five six eleven seventeen four twelve
+wiki,random-number,42,1,16,0,0.15074158344393904,0.5906889570367281,0.9984892220829643,two seven one ten five six eleven seventeen four twelve
+wiki,random-number,42,1,22,0,0.17096766932375873,0.6108019557378742,1.0,two seven one ten five six eleven seventeen four twelve
+wiki,random-number,43,0,8,6,0.7238140167054964,1.0,0.9499537047665125,five fifteen one seven six eight thirteen four ten seventeen
+wiki,random-number,43,0,16,6,0.6548672333918972,1.0,0.9958687202130835,five fifteen one seven six eight thirteen four ten seventeen
+wiki,random-number,43,0,22,6,0.6828530125966792,1.0,1.0,five fifteen one seven six eight thirteen four ten seventeen
+wiki,random-number,43,1,8,1,0.06602099730582646,0.5616690560784052,0.937050533526657,five fifteen one seven six eight thirteen four ten seventeen
+wiki,random-number,43,1,16,1,0.09235307137578037,0.6188866441928852,0.998282952979699,five fifteen one seven six eight thirteen four ten seventeen
+wiki,random-number,43,1,22,1,0.08230363247951777,0.6234730087224567,1.0,five fifteen one seven six eight thirteen four ten seventeen
+wiki,random-number,44,0,8,3,0.513411840320454,0.9999999999999998,0.9306775783581579,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki,random-number,44,0,16,1,0.5178641233757602,1.0,0.9941952328448013,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki,random-number,44,0,22,1,0.5212987417327107,1.0,1.0,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki,random-number,44,1,8,0,0.23647983428040736,0.8811783314291113,0.946689861429511,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki,random-number,44,1,16,0,0.19310187651299532,0.799797864147418,0.9993441667113556,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki,random-number,44,1,22,0,0.19653649486994582,0.8207366756873566,1.0,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-full,vocab,fixed,0,64,6,0.572436392825085,0.9999999999999999,0.6725623667543925,
+wiki-full,vocab,fixed,0,128,7,0.7285207159353916,1.0,0.9400609072301668,
+wiki-full,vocab,fixed,0,256,8,0.742131981275899,1.0,0.985543213706369,
+wiki-full,vocab,fixed,0,1000,9,0.7787679104167045,0.9999999999999998,0.9999999999999998,
+wiki-full,vocab,fixed,1,64,6,0.572436392825085,0.9999986465621841,0.6733169231414784,
+wiki-full,vocab,fixed,1,128,7,0.7285207159353916,0.9999986932680991,0.9402983666323986,
+wiki-full,vocab,fixed,1,256,8,0.7416231489267212,0.999996266329233,0.9855588767995155,
+wiki-full,vocab,fixed,1,1000,9,0.7792767427658823,0.9999967895323659,1.0,
+wiki-full,seasonal,fixed,0,8,10,0.8776085942445025,0.9999999999999999,0.9541264568828469,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-full,seasonal,fixed,0,16,12,0.8454249481590033,1.0,0.996966624358967,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-full,seasonal,fixed,0,22,12,0.8633612884675226,0.9999999999999999,0.9999999999999999,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-full,seasonal,fixed,1,8,8,0.8539478900077323,0.987168941661061,0.9623284123581117,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-full,seasonal,fixed,1,16,10,0.8286334806361342,0.9630723148402612,0.999673942227096,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-full,seasonal,fixed,1,22,10,0.8343578445643849,0.9693986168335981,0.9999999999999999,winter ski easter flower spring summer hurricane autumn halloween christmas
+wiki-full,random-number,42,0,8,12,0.7533262929578118,1.0,0.9863971836918038,two seven one ten five six eleven seventeen four twelve
+wiki-full,random-number,42,0,16,12,0.889566154450182,0.9999999999999999,0.9982515534148606,two seven one ten five six eleven seventeen four twelve
+wiki-full,random-number,42,0,22,12,0.8910926514977155,0.9999999999999999,0.9999999999999999,two seven one ten five six eleven seventeen four twelve
+wiki-full,random-number,42,1,8,3,0.29206976842808785,0.29189529901847794,0.8270810909319406,two seven one ten five six eleven seventeen four twelve
+wiki-full,random-number,42,1,16,3,0.14908787830911102,0.22493316363210905,0.9977772302979471,two seven one ten five six eleven seventeen four twelve
+wiki-full,random-number,42,1,22,3,0.16562492965739128,0.2351211498201831,1.0,two seven one ten five six eleven seventeen four twelve
+wiki-full,random-number,43,0,8,12,0.7727891303138648,1.0,0.9889940076476383,five fifteen one seven six eight thirteen four ten seventeen
+wiki-full,random-number,43,0,16,12,0.8852410794821703,0.9999999999999999,0.9989875195587852,five fifteen one seven six eight thirteen four ten seventeen
+wiki-full,random-number,43,0,22,12,0.889566154450182,1.0,1.0,five fifteen one seven six eight thirteen four ten seventeen
+wiki-full,random-number,43,1,8,2,0.04312354159282307,0.1076495878836948,0.8725883484090884,five fifteen one seven six eight thirteen four ten seventeen
+wiki-full,random-number,43,1,16,3,0.1259360064215187,0.23312868157526337,0.9949022481639492,five fifteen one seven six eight thirteen four ten seventeen
+wiki-full,random-number,43,1,22,4,0.14489001142839372,0.22751882675246562,1.0,five fifteen one seven six eight thirteen four ten seventeen
+wiki-full,random-number,44,0,8,12,0.7964498345506348,1.0,0.9877919197470153,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-full,random-number,44,0,16,12,0.8844778309584036,0.9999999999999999,0.9991970843638214,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-full,random-number,44,0,22,12,0.8872764088788817,1.0,1.0,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-full,random-number,44,1,8,3,0.06296800321075935,0.15314667080111524,0.8051311171160408,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-full,random-number,44,1,16,2,-0.011321519769207236,0.06852239748625183,0.99675274648756,thirteen three nine eight fourteen sixteen two six fifteen seventeen
+wiki-full,random-number,44,1,22,2,-0.018572380744991648,0.05321463308988167,1.0,thirteen three nine eight fourteen sixteen two six fifteen seventeen

@@ -1,0 +1,17 @@
+{
+  "vocabulary_size": 3000,
+  "context_window": 16,
+  "embedding_dims": [
+    64,
+    128,
+    256
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "articles": 12000,
+  "synthetic_pairs": 180000,
+  "noise": 0.25
+}

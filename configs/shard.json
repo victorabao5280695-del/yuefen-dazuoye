@@ -1,0 +1,9 @@
+{
+  "vocabulary_size": 25000,
+  "context_window": 16,
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

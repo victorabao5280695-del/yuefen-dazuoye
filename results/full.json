@@ -1,0 +1,15 @@
+{
+  "shards": 41,
+  "articles_kept": 3375239,
+  "raw_tokens": 2850247156,
+  "tokens_kept": 2625243351,
+  "ordered_pairs": 82171660128,
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "vocab": 25000,
+  "window": 16,
+  "count_dtype": "uint64",
+  "matrix_dtype": "float32",
+  "articles_scanned": 6407814,
+  "top65535_tokens": 2725951661,
+  "unique_words": 8586745
+}

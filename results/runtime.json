@@ -1,0 +1,16 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "torch": "2.12.1+cu130",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_memory_bytes": 50864390144,
+  "cuda": "13.0",
+  "memory_limit_bytes": 98784247808,
+  "cpu_quota": "2500000 100000",
+  "official_commit": "738ce8aaafbad3a4a63b04c2b7d71973a58de8c2"
+}

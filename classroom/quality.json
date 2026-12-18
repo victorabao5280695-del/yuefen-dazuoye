@@ -1,0 +1,11 @@
+{
+  "sample": "20231101.en shard 0, first 12000 rows",
+  "rows": 12000,
+  "missing_or_blank": {
+    "id": 0,
+    "title": 0,
+    "text": 0
+  },
+  "duplicate_ids": 0,
+  "nonpositive_or_nonnumeric_ids": 0
+}
